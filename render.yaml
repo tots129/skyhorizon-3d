@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: skyhorizon-3d
+    runtime: static
+    staticPublishPath: .
+    buildCommand: ""
